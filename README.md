@@ -4,7 +4,7 @@ A tiny, heavily commented Ruby script that shows the idea behind **post-quantum 
 
 LWE is the math behind **ML-KEM**, NIST's main post-quantum encryption standard (FIPS 203).
 
-Read the blog post: _[Add your blog post link]_
+Read the blog post: _[https://payalgupta.hashnode.dev/security-concepts-explained-through-simulations-1-let-s-build-the-math-behind-post-quantum-encryption-in-ruby]_
 
 ## What it does
 
